@@ -1,0 +1,44 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "website-checks": {
+      "type": "remote",
+      "url": "https://redcenterstudio.com/api/tools/mcp",
+      "enabled": true
+    },
+    "app-mover": {
+      "type": "remote",
+      "url": "https://nc.redcenterstudio.com/mcp",
+      "enabled": true
+    },
+    "tollbooth": {
+      "type": "remote",
+      "url": "https://tollbooth.redcenterstudio.com/mcp",
+      "enabled": true
+    },
+    "webdesk": {
+      "type": "remote",
+      "url": "https://mcp.redcenterstudio.com/mcp",
+      "enabled": true
+    },
+    "site-watch": {
+      "type": "remote",
+      "url": "https://mcp.redcenterstudio.com/sitewatch/mcp",
+      "enabled": true
+    },
+    "vaultsheet": {
+      "type": "remote",
+      "url": "https://mcp.redcenterstudio.com/vaultsheet/mcp",
+      "enabled": true
+    },
+    "webdesk-agents": {
+      "type": "remote",
+      "url": "https://redcenterstudio.com/api/webdesk/mcp",
+      "headers": {
+        "Authorization": "Bearer {env:WEBDESK_API_KEY}"
+      },
+      "oauth": false,
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Red Center Studio">
+  <rect x="0" y="0" width="128" height="128" rx="26" ry="26" fill="#C62828"/>
+  <rect x="26" y="34" width="34" height="60" rx="10" ry="10" fill="#FFFFFF"/>
+  <rect x="50" y="34" width="52" height="26" rx="10" ry="10" fill="#FFFFFF"/>
+  <rect x="50" y="68" width="52" height="26" rx="10" ry="10" fill="#FFFFFF" fill-opacity="0.55"/>
+</svg>

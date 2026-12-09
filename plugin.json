@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "red-center-studio",
+  "displayName": "Red Center Studio",
+  "version": "1.0.0",
+  "description": "Move a Bubble app to your own Cloudflare account, publish a small business website, watch a domain, fill security questionnaires and audit any site.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit example.com for AI search readiness and give me the three fixes that matter most",
+    "Move my Bubble app to my own Cloudflare account, starting with the free audit",
+    "Watch my site and tell me what will break first"
+  ],
+  "author": {
+    "name": "Red Center Studio",
+    "url": "https://redcenterstudio.com"
+  },
+  "homepage": "https://redcenterstudio.com/claude-connectors/",
+  "repository": "https://github.com/Red-Center-Studio/red-center-studio-plugin",
+  "license": "MIT",
+  "keywords": [
+    "bubble",
+    "cloudflare",
+    "migration",
+    "geo",
+    "llms-txt",
+    "dns",
+    "uptime",
+    "compliance"
+  ]
+}

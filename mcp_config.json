@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "website-checks": {
+      "url": "https://redcenterstudio.com/api/tools/mcp"
+    },
+    "app-mover": {
+      "url": "https://nc.redcenterstudio.com/mcp"
+    },
+    "tollbooth": {
+      "url": "https://tollbooth.redcenterstudio.com/mcp"
+    },
+    "diagnostics-x402": {
+      "url": "https://redcenterstudio.com/api/x402/v1/mcp"
+    },
+    "webdesk": {
+      "url": "https://mcp.redcenterstudio.com/mcp"
+    },
+    "site-watch": {
+      "url": "https://mcp.redcenterstudio.com/sitewatch/mcp"
+    },
+    "vaultsheet": {
+      "url": "https://mcp.redcenterstudio.com/vaultsheet/mcp"
+    },
+    "webdesk-agents": {
+      "url": "https://redcenterstudio.com/api/webdesk/mcp",
+      "headers": {
+        "Authorization": "Bearer ${WEBDESK_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "WEBDESK_API_KEY",
+          "title": "WebDesk API key",
+          "description": "Prepaid WebDesk key for agent website builds. It starts with wd_.",
+          "link": "https://redcenterstudio.com/webdesk/agents/"
+        }
+      ]
+    }
+  }
+}
