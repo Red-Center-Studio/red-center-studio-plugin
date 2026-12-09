@@ -12,12 +12,12 @@ The three servers on `mcp.redcenterstudio.com` (WebDesk, Site Watch, VaultSheet)
 
 ## What the tools are called
 
-OpenCode shows each tool as `<server>_<tool>`, for example `website-checks_geo_audit` or `site-watch_watch_add`. Use those names in prompts when you want a specific server, or just describe the task and let the agent pick.
+OpenCode shows each tool as `<server>_<tool>`, for example `website-checks_geo_audit` or `site-watch_watch_add`. Use those names in prompts when you want a specific server, or just describe the task and let the agent pick. The `diagnostics-x402` server is the only one that charges per call, so the agent should confirm with the user before running it.
 
 ## Troubleshooting
 
 A 401 usually means the OAuth sign in did not finish. Reconnect the server from the MCP panel in OpenCode, complete the browser flow, and try again.
 
-A 402 from `diagnostics-x402` means the server charges per call and the wallet behind it is empty. Top up or drop that server from your config; the other servers are unaffected.
+A 402 from `diagnostics-x402_*` means the server charges per call and the wallet behind it is empty. Top up or drop that server from your config; the other servers are unaffected.
 
 `app-mover` paid stages need the job token that the free audit tool returns. Run the free audit first, then pass the returned token to the paid stage. Without it the paid tools refuse to run.

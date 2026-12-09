@@ -16,6 +16,11 @@
       "url": "https://tollbooth.redcenterstudio.com/mcp",
       "enabled": true
     },
+    "diagnostics-x402": {
+      "type": "remote",
+      "url": "https://redcenterstudio.com/api/x402/v1/mcp",
+      "enabled": true
+    },
     "webdesk": {
       "type": "remote",
       "url": "https://mcp.redcenterstudio.com/mcp",
