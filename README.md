@@ -1,6 +1,24 @@
 # Red Center Studio agent plugin
 
-Red Center Studio ships eight remote MCP servers that let an AI agent audit a website, move a Bubble app onto your own Cloudflare account, publish a small business site, watch a domain, fill security questionnaires and check any page. This repository is the Google Antigravity plugin manifest plus ready made client configs for Claude Code, Cursor and OpenCode. There is no build step and no local server: every tool is a remote MCP endpoint.
+[![GitHub stars](https://img.shields.io/github/stars/Red-Center-Studio/red-center-studio-plugin?style=flat)](https://github.com/Red-Center-Studio/red-center-studio-plugin/stargazers)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![MCP](https://img.shields.io/badge/MCP-remote%20HTTPS-6b7280)](https://modelcontextprotocol.io)
+
+Eight remote MCP servers, one install. Website audits, Bubble to Cloudflare migration, small business website publishing, domain monitoring and security questionnaire filling, in Google Antigravity, Claude Code, Cursor or OpenCode.
+
+No build step, no local process, no binaries. Every tool is a hosted HTTPS endpoint.
+
+## Add it in one paste
+
+Claude Desktop, claude.ai and mobile:
+
+1. Open Settings, then Connectors, then Add custom connector.
+2. Paste `https://redcenterstudio.com/api/tools/mcp` and save.
+3. Turn it on in a chat and ask for an audit.
+
+OpenCode, Cursor and any other MCP client: copy the `mcp` block from `opencode.json.example` into the client config. The full walkthrough is in `docs/opencode.md`.
+
+Google Antigravity: `agy plugin install .` from a checkout, or the Marketplace install once listed.
 
 ## What is included
 
@@ -68,3 +86,11 @@ A few things you can ask once the servers are connected:
 ## License
 
 MIT. Copyright (c) 2026 Red Center Studio. See `LICENSE`.
+
+## What it is not
+
+- It is not an SDK and it ships no code that runs on your machine.
+- It does not read your files, your environment or your prompts. The servers only see the arguments of the tool call you make.
+- It does not bundle a client secret. The three OAuth servers register the client dynamically at sign-in time.
+
+If this saves you time, a star helps the next person find it: [star the repository](https://github.com/Red-Center-Studio/red-center-studio-plugin/stargazers).
