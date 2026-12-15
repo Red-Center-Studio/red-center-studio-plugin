@@ -1,0 +1,42 @@
+{
+  "name": "red-center-studio",
+  "version": "1.0.0",
+  "description": "Move a Bubble app to your own Cloudflare account, publish a small business website, watch a domain, fill security questionnaires and audit any site.",
+  "mcpServers": {
+    "website-checks": {
+      "httpUrl": "https://redcenterstudio.com/api/tools/mcp"
+    },
+    "app-mover": {
+      "httpUrl": "https://nc.redcenterstudio.com/mcp"
+    },
+    "tollbooth": {
+      "httpUrl": "https://tollbooth.redcenterstudio.com/mcp"
+    },
+    "diagnostics-x402": {
+      "httpUrl": "https://redcenterstudio.com/api/x402/v1/mcp"
+    },
+    "webdesk": {
+      "httpUrl": "https://mcp.redcenterstudio.com/mcp"
+    },
+    "site-watch": {
+      "httpUrl": "https://mcp.redcenterstudio.com/sitewatch/mcp"
+    },
+    "vaultsheet": {
+      "httpUrl": "https://mcp.redcenterstudio.com/vaultsheet/mcp"
+    },
+    "webdesk-agents": {
+      "httpUrl": "https://redcenterstudio.com/api/webdesk/mcp",
+      "headers": {
+        "Authorization": "Bearer ${WEBDESK_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "WebDesk API key",
+      "description": "Prepaid WebDesk key for agent website builds. It starts with wd_. Create one at https://redcenterstudio.com/webdesk/agents/",
+      "envVar": "WEBDESK_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
