@@ -15,7 +15,7 @@ description: >-
 Call the website-checks MCP tools in this order, using only the ones the request needs:
 
 1. `geo_audit` for AI search readiness and structured data.
-2. `ai_crawler_check` for robots.txt, llms.txt and AI crawler access.
+2. `ai_crawler_check` for robots.txt rules, firewall blocks and AI crawler access.
 3. `domain_health` for domain expiry, DNS records and certificate status.
 4. `spof_scan` for DNS and hosting single points of failure.
 5. `quantum_readiness` for post quantum cryptography posture.
